@@ -1,0 +1,15 @@
+<audio id="audio" controls src="Q01.mp3"></audio>
+
+<script>
+const audio = document.getElementById("audio");
+const totalPlays = 2;
+let played = 1;
+
+audio.addEventListener("ended", () => {
+  if (played < totalPlays) {
+    played++;
+    audio.currentTime = 0;
+    audio.play();
+  }
+});
+</script>
